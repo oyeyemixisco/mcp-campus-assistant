@@ -1,0 +1,1 @@
+AI agents use tools to perform actions and achieve goals. An agent may select tools, inspect results and decide its next step.

@@ -1,0 +1,1 @@
+RAG retrieves external knowledge to improve LLM answers. A retrieval step selects relevant documents before generation.

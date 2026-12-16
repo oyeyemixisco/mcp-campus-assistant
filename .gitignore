@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.DS_Store
+workspace/*
+!workspace/rag.txt
+!workspace/mcp.txt
+!workspace/agents.txt

@@ -1,0 +1,1 @@
+MCP standardizes how AI applications access external tools, resources and prompts. It is a protocol, not an agent.
