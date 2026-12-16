@@ -1,6 +1,9 @@
-# Campus MCP Assistant
+# University MCP Assistant 
 
-A browser-based assistant for querying university courses, reading local notes and drafting study summaries. Built from two MCP workshop examples, with separate servers, a shared client and a Groq-powered tool-calling agent.
+A browser-based assistant for querying university courses, reading local notes and drafting study summaries for students. MCP with separate servers, a shared client and a Groq-powered tool-calling agent.
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-16 at 23 34 28" src="https://github.com/user-attachments/assets/05a294da-ed0a-4f68-91b3-8e62163119f4" />
+
 
 ## What it does
 
@@ -10,6 +13,9 @@ A browser-based assistant for querying university courses, reading local notes a
 - Drafts summaries for review; saves `summary.md` only after approval.
 - Displays discovered MCP tools, their input schemas, resources, prompts and tool-call results.
 - Runs two fixed MCP demo workflows without an LLM or API key.
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-16 at 23 36 18" src="https://github.com/user-attachments/assets/a5f5d872-f4b3-4908-878f-01951c259905" />
+
 
 ## Architecture
 
@@ -69,7 +75,13 @@ Open <http://localhost:8501>. Select **MCP demo (no API key)** if you only want 
 
 The example course `AI202` has a Friday schedule and a deadline of 2026-12-18. These are fictional data, not a live university timetable.
 
+<img width="1792" height="1120" alt="Screenshot 2026-12-16 at 23 38 30" src="https://github.com/user-attachments/assets/e881b516-212e-4e91-8ab5-e9f19896d238" />
+
+
 ## Interface
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-16 at 23 38 46" src="https://github.com/user-attachments/assets/c912fe5a-1984-428e-91eb-baf60f44152e" />
+
 
 | Tab | Function |
 | --- | --- |
@@ -132,5 +144,6 @@ mcp-campus-assistant/
 
 - [Model Context Protocol Python SDK](https://github.com/modelcontextprotocol/python-sdk)
 - [Official filesystem server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) — inspiration for the restricted Python implementation
+- AI Worshop course delivered by Masoud Navidi
 - [Groq local tool calling](https://console.groq.com/docs/tool-use/local-tool-calling)
 - [Streamlit](https://streamlit.io/)
