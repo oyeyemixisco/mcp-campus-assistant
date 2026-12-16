@@ -62,6 +62,8 @@ python -m streamlit run app.py --server.address 127.0.0.1
 
 Open <http://localhost:8501>. Select **MCP demo (no API key)** if you only want to explore MCP. Demo mode makes real MCP calls but uses fixed workflows rather than an LLM.
 
+<img width="1792" height="1120" alt="Screenshot 2026-12-16 at 23 38 30" src="https://github.com/user-attachments/assets/e881b516-212e-4e91-8ab5-e9f19896d238" />
+
 ## Try it
 
 | Question / action | Expected workflow |
@@ -74,8 +76,6 @@ Open <http://localhost:8501>. Select **MCP demo (no API key)** if you only want 
 | Render the study plan prompt for AI202. | Retrieve the reusable MCP prompt |
 
 The example course `AI202` has a Friday schedule and a deadline of 2026-12-18. These are fictional data, not a live university timetable.
-
-<img width="1792" height="1120" alt="Screenshot 2026-12-16 at 23 38 30" src="https://github.com/user-attachments/assets/e881b516-212e-4e91-8ab5-e9f19896d238" />
 
 
 ## Interface
